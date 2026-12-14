@@ -1,0 +1,21 @@
+# Build and IDE artifacts
+/build/
+/.xmake/
+/.vs/
+/.vscode/
+*.user
+*.suo
+*.obj
+*.o
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.dll
+*.exe
+# Local logs and packages
+*.log
+*.zip
+*.7z
+*.bak
+/dist/
